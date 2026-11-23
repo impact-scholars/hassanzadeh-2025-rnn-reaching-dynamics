@@ -1,0 +1,54 @@
+version: 1
+
+# Converted from Zenodo record 15319857 (https://zenodo.org/records/15319857).
+project:
+  id: isp-hassanzadeh-2025-rnn-reaching-dynamics
+  title: "Training Dynamics of Recurrent Neural Networks in Random-Target Reaching Task"
+  doi: 10.5281/zenodo.15319857
+  date: 2025-05-01
+  authors:
+  - name:
+      given: "Zakieh"
+      family: "Hassanzadeh"
+    affiliations:
+    - "University of Tehran"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Amaia"
+      family: "Zurinaga Gutierrez"
+    affiliations:
+    - "Real-World Solutions , Alira Health, Barcelona, Spain"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Mengchun"
+      family: "Zhang"
+    affiliations:
+    - "School of Public Health , University of Pittsburgh, Pittsburgh, United States of America"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Alex"
+      family: "Murphy"
+    affiliations:
+    - "University of Alberta, Edmonton"
+    # roles: from the CRediT sheet
+  keywords:
+  - "RNN"
+  - "Neural Dynamics"
+  - "MotorNET"
+  - "Parameter Optimization"
+  - "Loss Pattern"
+  github: https://github.com/impact-scholars/hassanzadeh-2025-rnn-reaching-dynamics
+  bibliography:
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/1Xs34xg-CdI?feature=shared
+  - file: "ISP2025-Motorologist-Codes.zip"
+    title: Code
+  options:
+    youtube: https://youtu.be/1Xs34xg-CdI?feature=shared
+    oaktree-sapling:
+      version: v0.4.0-dev.12
+      edition: isp-micropublication-2024
