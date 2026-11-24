@@ -8,27 +8,22 @@ project:
   doi: 10.5281/zenodo.15319857
   date: 2025-05-01
   authors:
-  - name:
-      given: Zakieh
-      family: Hassanzadeh
+  - name: Zakieh Hassanzadeh
     affiliations:
     - Human Motor Control and Computational Neuroscience Lab, School of Electrical and Computer Engineering, University College of Engineering, University of Tehran, Tehran, Iran
     roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing - original draft, Writing - review & editing]
   - name:
       given: Amaia
       family: Zurinaga Gutierrez
+      literal: Amaia Zurinaga Gutierrez
     affiliations:
     - Real-World Solutions , Alira Health, Barcelona, Spain
     roles: [Conceptualization, Data curation, Formal analysis, Funding acquisition, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing - original draft, Writing - review & editing]
-  - name:
-      given: Mengchun
-      family: Zhang
+  - name: Mengchun Zhang
     affiliations:
     - School of Public Health , University of Pittsburgh, Pittsburgh, United States of America
     roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing - original draft, Writing - review & editing]
-  - name:
-      given: Alex
-      family: Murphy
+  - name: Alex Murphy
     affiliations:
     - University of Alberta, Edmonton, Canada
     roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing - original draft, Writing - review & editing]
