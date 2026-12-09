@@ -7,6 +7,10 @@ acknowledgements: |
   We thank Dr. Alex Murphy for mentorship and invaluable guidance throughout this research project. We gratefully acknowledge the Impact Scholars Program for providing research resources. Finally, we thank the developers of MotorNet and the Computation-through-Dynamics Benchmark for creating open-source tools that made this research possible.
 ---
 
+:::{important} Reconstructed paper
+This is a reconstruction of a paper originally published on Zenodo. It was converted to this platform without the authors' direct input, and its layout differs from the original. The version of record is at <https://zenodo.org/records/15319857>.
+:::
+
 # Description
 
 Recurrent neural networks have become central to modeling biological motor control, with significant implications for understanding how the brain coordinates movement [@sussillo2015]. A key challenge in this field is developing models that can learn to generate precise muscle activations for coordinated movement—similar to how the brain must control multiple muscles to achieve seemingly simple tasks. In our research, we implemented a random-target reaching task using the MotorNet framework [@codol2024], where a Gated Recurrent Unit (GRU) network controlled a biomechanically realistic 2-joint arm model actuated by 6 Hill-type muscles simulated in MuJoCo [@todorov2012]. This task required the network to maintain an initial arm position, process a visual target, wait through a delay period, and then generate appropriate muscle activations to move accurately to the target.
